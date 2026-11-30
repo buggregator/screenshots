@@ -1,0 +1,23 @@
+[
+  {
+    "id": "screens-eventpage-eventpage--default",
+    "title": "Screens/EventPage/EventPage",
+    "name": "Default",
+    "filename": "screens-eventpage-eventpage--default.png",
+    "label": "Screens/EventPage/EventPage / Default"
+  },
+  {
+    "id": "shared-previewcardheader--default",
+    "title": "Shared/PreviewCardHeader",
+    "name": "Default",
+    "filename": "shared-previewcardheader--default.png",
+    "label": "Shared/PreviewCardHeader / Default"
+  },
+  {
+    "id": "shared-previewcard--default",
+    "title": "Shared/PreviewCard",
+    "name": "Default",
+    "filename": "shared-previewcard--default.png",
+    "label": "Shared/PreviewCard / Default"
+  }
+]
