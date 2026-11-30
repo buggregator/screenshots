@@ -1,0 +1,44 @@
+[
+  {
+    "id": "screens-settings-settingspagecontent--default",
+    "title": "Screens/Settings/SettingsPageContent",
+    "name": "Default",
+    "filename": "screens-settings-settingspagecontent--default.png",
+    "label": "Screens/Settings/SettingsPageContent / Default"
+  },
+  {
+    "id": "shared-iconsvg--default",
+    "title": "Shared/IconSvg",
+    "name": "Default",
+    "filename": "shared-iconsvg--default.png",
+    "label": "Shared/IconSvg / Default"
+  },
+  {
+    "id": "shared-iconsvg--all-icons",
+    "title": "Shared/IconSvg",
+    "name": "All Icons",
+    "filename": "shared-iconsvg--all-icons.png",
+    "label": "Shared/IconSvg / All Icons"
+  },
+  {
+    "id": "shared-previewcardheader--default",
+    "title": "Shared/PreviewCardHeader",
+    "name": "Default",
+    "filename": "shared-previewcardheader--default.png",
+    "label": "Shared/PreviewCardHeader / Default"
+  },
+  {
+    "id": "shared-previewcard--default",
+    "title": "Shared/PreviewCard",
+    "name": "Default",
+    "filename": "shared-previewcard--default.png",
+    "label": "Shared/PreviewCard / Default"
+  },
+  {
+    "id": "widgets-layoutpreviewevents--default",
+    "title": "Widgets/LayoutPreviewEvents",
+    "name": "Default",
+    "filename": "widgets-layoutpreviewevents--default.png",
+    "label": "Widgets/LayoutPreviewEvents / Default"
+  }
+]
