@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entities-profiler-callstatboard--default",
+    "title": "Entities/Profiler/CallStatBoard",
+    "name": "Default",
+    "filename": "entities-profiler-callstatboard--default.png",
+    "label": "Entities/Profiler/CallStatBoard / Default"
+  },
+  {
+    "id": "entities-profiler-flamegraph--default",
+    "title": "Entities/Profiler/FlameGraph",
+    "name": "Default",
+    "filename": "entities-profiler-flamegraph--default.png",
+    "label": "Entities/Profiler/FlameGraph / Default"
+  },
+  {
+    "id": "entities-profiler-statboard--default",
+    "title": "Entities/Profiler/StatBoard",
+    "name": "Default",
+    "filename": "entities-profiler-statboard--default.png",
+    "label": "Entities/Profiler/StatBoard / Default"
+  },
+  {
+    "id": "entities-profiler-statboard--large-peaks",
+    "title": "Entities/Profiler/StatBoard",
+    "name": "Large Peaks",
+    "filename": "entities-profiler-statboard--large-peaks.png",
+    "label": "Entities/Profiler/StatBoard / Large Peaks"
+  },
+  {
+    "id": "entities-profiler-topfunctions--default",
+    "title": "Entities/Profiler/TopFunctions",
+    "name": "Default",
+    "filename": "entities-profiler-topfunctions--default.png",
+    "label": "Entities/Profiler/TopFunctions / Default"
+  }
+]
