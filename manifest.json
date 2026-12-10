@@ -1,0 +1,16 @@
+[
+  {
+    "id": "entities-profiler-flamegraph--default",
+    "title": "Entities/Profiler/FlameGraph",
+    "name": "Default",
+    "filename": "entities-profiler-flamegraph--default.png",
+    "label": "Entities/Profiler/FlameGraph / Default"
+  },
+  {
+    "id": "entities-profiler-topfunctions--default",
+    "title": "Entities/Profiler/TopFunctions",
+    "name": "Default",
+    "filename": "entities-profiler-topfunctions--default.png",
+    "label": "Entities/Profiler/TopFunctions / Default"
+  }
+]
