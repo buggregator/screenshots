@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--unhandled",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Unhandled",
+    "filename": "entities-sentry-sentryexceptiongroupcard--unhandled.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Unhandled"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--handled",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Handled",
+    "filename": "entities-sentry-sentryexceptiongroupcard--handled.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Handled"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--single-occurrence",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Single Occurrence",
+    "filename": "entities-sentry-sentryexceptiongroupcard--single-occurrence.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Single Occurrence"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--long-class-name",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Long Class Name",
+    "filename": "entities-sentry-sentryexceptiongroupcard--long-class-name.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Long Class Name"
+  },
+  {
+    "id": "screens-sentry-sentrytracedetailpage--default",
+    "title": "Screens/Sentry/SentryTraceDetailPage",
+    "name": "Default",
+    "filename": "screens-sentry-sentrytracedetailpage--default.png",
+    "label": "Screens/Sentry/SentryTraceDetailPage / Default"
+  }
+]
