@@ -1,0 +1,65 @@
+[
+  {
+    "id": "entities-sentry-previewcard--spiral",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "Spiral",
+    "filename": "entities-sentry-previewcard--spiral.png",
+    "label": "Entities/Sentry/PreviewCard / Spiral"
+  },
+  {
+    "id": "entities-sentry-previewcard--laravel",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "Laravel",
+    "filename": "entities-sentry-previewcard--laravel.png",
+    "label": "Entities/Sentry/PreviewCard / Laravel"
+  },
+  {
+    "id": "entities-sentry-previewcard--event",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "Event",
+    "filename": "entities-sentry-previewcard--event.png",
+    "label": "Entities/Sentry/PreviewCard / Event"
+  },
+  {
+    "id": "entities-sentry-previewcard--js-event",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "JS Event",
+    "filename": "entities-sentry-previewcard--js-event.png",
+    "label": "Entities/Sentry/PreviewCard / JS Event"
+  },
+  {
+    "id": "entities-sentry-previewcard--python",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "Python",
+    "filename": "entities-sentry-previewcard--python.png",
+    "label": "Entities/Sentry/PreviewCard / Python"
+  },
+  {
+    "id": "entities-sentry-previewcard--python-log",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "Python Log",
+    "filename": "entities-sentry-previewcard--python-log.png",
+    "label": "Entities/Sentry/PreviewCard / Python Log"
+  },
+  {
+    "id": "entities-sentry-previewcard--with-occurrence-badge",
+    "title": "Entities/Sentry/PreviewCard",
+    "name": "With Occurrence Badge",
+    "filename": "entities-sentry-previewcard--with-occurrence-badge.png",
+    "label": "Entities/Sentry/PreviewCard / With Occurrence Badge"
+  },
+  {
+    "id": "widgets-layoutsidebar--collapsed",
+    "title": "Widgets/LayoutSidebar",
+    "name": "Collapsed",
+    "filename": "widgets-layoutsidebar--collapsed.png",
+    "label": "Widgets/LayoutSidebar / Collapsed"
+  },
+  {
+    "id": "widgets-layoutsidebar--expanded",
+    "title": "Widgets/LayoutSidebar",
+    "name": "Expanded",
+    "filename": "widgets-layoutsidebar--expanded.png",
+    "label": "Widgets/LayoutSidebar / Expanded"
+  }
+]
