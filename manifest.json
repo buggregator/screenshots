@@ -1,0 +1,184 @@
+[
+  {
+    "id": "entities-genai-calltable--default",
+    "title": "Entities/GenAI/CallTable",
+    "name": "Default",
+    "filename": "entities-genai-calltable--default.png",
+    "label": "Entities/GenAI/CallTable / Default"
+  },
+  {
+    "id": "entities-genai-calltable--beside-the-panel",
+    "title": "Entities/GenAI/CallTable",
+    "name": "Beside The Panel",
+    "filename": "entities-genai-calltable--beside-the-panel.png",
+    "label": "Entities/GenAI/CallTable / Beside The Panel"
+  },
+  {
+    "id": "entities-genai-calltable--phone",
+    "title": "Entities/GenAI/CallTable",
+    "name": "Phone",
+    "filename": "entities-genai-calltable--phone.png",
+    "label": "Entities/GenAI/CallTable / Phone"
+  },
+  {
+    "id": "entities-genai-calltable--new-call",
+    "title": "Entities/GenAI/CallTable",
+    "name": "New Call",
+    "filename": "entities-genai-calltable--new-call.png",
+    "label": "Entities/GenAI/CallTable / New Call"
+  },
+  {
+    "id": "entities-genai-calltable--one-run",
+    "title": "Entities/GenAI/CallTable",
+    "name": "One Run",
+    "filename": "entities-genai-calltable--one-run.png",
+    "label": "Entities/GenAI/CallTable / One Run"
+  },
+  {
+    "id": "entities-genai-modeltable--default",
+    "title": "Entities/GenAI/ModelTable",
+    "name": "Default",
+    "filename": "entities-genai-modeltable--default.png",
+    "label": "Entities/GenAI/ModelTable / Default"
+  },
+  {
+    "id": "entities-genai-modeltable--few-models",
+    "title": "Entities/GenAI/ModelTable",
+    "name": "Few Models",
+    "filename": "entities-genai-modeltable--few-models.png",
+    "label": "Entities/GenAI/ModelTable / Few Models"
+  },
+  {
+    "id": "entities-genai-totalsstrip--default",
+    "title": "Entities/GenAI/TotalsStrip",
+    "name": "Default",
+    "filename": "entities-genai-totalsstrip--default.png",
+    "label": "Entities/GenAI/TotalsStrip / Default"
+  },
+  {
+    "id": "entities-genai-totalsstrip--compact",
+    "title": "Entities/GenAI/TotalsStrip",
+    "name": "Compact",
+    "filename": "entities-genai-totalsstrip--compact.png",
+    "label": "Entities/GenAI/TotalsStrip / Compact"
+  },
+  {
+    "id": "entities-genai-totalsstrip--no-prices",
+    "title": "Entities/GenAI/TotalsStrip",
+    "name": "No Prices",
+    "filename": "entities-genai-totalsstrip--no-prices.png",
+    "label": "Entities/GenAI/TotalsStrip / No Prices"
+  },
+  {
+    "id": "entities-profiler-flamegraph--default",
+    "title": "Entities/Profiler/FlameGraph",
+    "name": "Default",
+    "filename": "entities-profiler-flamegraph--default.png",
+    "label": "Entities/Profiler/FlameGraph / Default"
+  },
+  {
+    "id": "entities-sentry-sentrypagemodules--default",
+    "title": "Entities/Sentry/SentryPageModules",
+    "name": "Default",
+    "filename": "entities-sentry-sentrypagemodules--default.png",
+    "label": "Entities/Sentry/SentryPageModules / Default"
+  },
+  {
+    "id": "entities-sentry-sentrypagemodules--python",
+    "title": "Entities/Sentry/SentryPageModules",
+    "name": "Python",
+    "filename": "entities-sentry-sentrypagemodules--python.png",
+    "label": "Entities/Sentry/SentryPageModules / Python"
+  },
+  {
+    "id": "screens-llmcalls-llmcallspage--default",
+    "title": "Screens/LlmCalls/LlmCallsPage",
+    "name": "Default",
+    "filename": "screens-llmcalls-llmcallspage--default.png",
+    "label": "Screens/LlmCalls/LlmCallsPage / Default"
+  },
+  {
+    "id": "screens-llmcalls-llmcallspage--empty",
+    "title": "Screens/LlmCalls/LlmCallsPage",
+    "name": "Empty",
+    "filename": "screens-llmcalls-llmcallspage--empty.png",
+    "label": "Screens/LlmCalls/LlmCallsPage / Empty"
+  },
+  {
+    "id": "screens-llmcalls-llmcallspage--failed",
+    "title": "Screens/LlmCalls/LlmCallsPage",
+    "name": "Failed",
+    "filename": "screens-llmcalls-llmcallspage--failed.png",
+    "label": "Screens/LlmCalls/LlmCallsPage / Failed"
+  },
+  {
+    "id": "screens-settings-settingspagecontent--default",
+    "title": "Screens/Settings/SettingsPageContent",
+    "name": "Default",
+    "filename": "screens-settings-settingspagecontent--default.png",
+    "label": "Screens/Settings/SettingsPageContent / Default"
+  },
+  {
+    "id": "shared-headerrows--default",
+    "title": "Shared/HeaderRows",
+    "name": "Default",
+    "filename": "shared-headerrows--default.png",
+    "label": "Shared/HeaderRows / Default"
+  },
+  {
+    "id": "shared-headerrows--empty",
+    "title": "Shared/HeaderRows",
+    "name": "Empty",
+    "filename": "shared-headerrows--empty.png",
+    "label": "Shared/HeaderRows / Empty"
+  },
+  {
+    "id": "shared-headerrows--read-only",
+    "title": "Shared/HeaderRows",
+    "name": "Read Only",
+    "filename": "shared-headerrows--read-only.png",
+    "label": "Shared/HeaderRows / Read Only"
+  },
+  {
+    "id": "shared-headerrows--with-error",
+    "title": "Shared/HeaderRows",
+    "name": "With Error",
+    "filename": "shared-headerrows--with-error.png",
+    "label": "Shared/HeaderRows / With Error"
+  },
+  {
+    "id": "shared-rulerow--default",
+    "title": "Shared/RuleRow",
+    "name": "Default",
+    "filename": "shared-rulerow--default.png",
+    "label": "Shared/RuleRow / Default"
+  },
+  {
+    "id": "shared-rulerow--selected",
+    "title": "Shared/RuleRow",
+    "name": "Selected",
+    "filename": "shared-rulerow--selected.png",
+    "label": "Shared/RuleRow / Selected"
+  },
+  {
+    "id": "shared-rulerow--off",
+    "title": "Shared/RuleRow",
+    "name": "Off",
+    "filename": "shared-rulerow--off.png",
+    "label": "Shared/RuleRow / Off"
+  },
+  {
+    "id": "shared-rulerow--read-only",
+    "title": "Shared/RuleRow",
+    "name": "Read Only",
+    "filename": "shared-rulerow--read-only.png",
+    "label": "Shared/RuleRow / Read Only"
+  },
+  {
+    "id": "shared-rulerow--dropped",
+    "title": "Shared/RuleRow",
+    "name": "Dropped",
+    "filename": "shared-rulerow--dropped.png",
+    "label": "Shared/RuleRow / Dropped"
+  }
+]
