@@ -1,0 +1,30 @@
+[
+  {
+    "id": "entities-genai-chatview--default",
+    "title": "Entities/GenAI/ChatView",
+    "name": "Default",
+    "filename": "entities-genai-chatview--default.png",
+    "label": "Entities/GenAI/ChatView / Default"
+  },
+  {
+    "id": "screens-llmcalls-llmchatpage--default",
+    "title": "Screens/LlmCalls/LlmChatPage",
+    "name": "Default",
+    "filename": "screens-llmcalls-llmchatpage--default.png",
+    "label": "Screens/LlmCalls/LlmChatPage / Default"
+  },
+  {
+    "id": "screens-llmcalls-llmchatpage--forked",
+    "title": "Screens/LlmCalls/LlmChatPage",
+    "name": "Forked",
+    "filename": "screens-llmcalls-llmchatpage--forked.png",
+    "label": "Screens/LlmCalls/LlmChatPage / Forked"
+  },
+  {
+    "id": "screens-llmcalls-llmchatpage--deleted",
+    "title": "Screens/LlmCalls/LlmChatPage",
+    "name": "Deleted",
+    "filename": "screens-llmcalls-llmchatpage--deleted.png",
+    "label": "Screens/LlmCalls/LlmChatPage / Deleted"
+  }
+]
