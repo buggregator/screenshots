@@ -1,0 +1,79 @@
+[
+  {
+    "id": "entities-sentry-sentryemptystate--exceptions",
+    "title": "Entities/Sentry/SentryEmptyState",
+    "name": "Exceptions",
+    "filename": "entities-sentry-sentryemptystate--exceptions.png",
+    "label": "Entities/Sentry/SentryEmptyState / Exceptions"
+  },
+  {
+    "id": "entities-sentry-sentryemptystate--traces",
+    "title": "Entities/Sentry/SentryEmptyState",
+    "name": "Traces",
+    "filename": "entities-sentry-sentryemptystate--traces.png",
+    "label": "Entities/Sentry/SentryEmptyState / Traces"
+  },
+  {
+    "id": "entities-sentry-sentryemptystate--metrics",
+    "title": "Entities/Sentry/SentryEmptyState",
+    "name": "Metrics",
+    "filename": "entities-sentry-sentryemptystate--metrics.png",
+    "label": "Entities/Sentry/SentryEmptyState / Metrics"
+  },
+  {
+    "id": "entities-sentry-sentryemptystate--metrics-without-otlp",
+    "title": "Entities/Sentry/SentryEmptyState",
+    "name": "Metrics Without Otlp",
+    "filename": "entities-sentry-sentryemptystate--metrics-without-otlp.png",
+    "label": "Entities/Sentry/SentryEmptyState / Metrics Without Otlp"
+  },
+  {
+    "id": "entities-sentry-sentryemptystate--logs",
+    "title": "Entities/Sentry/SentryEmptyState",
+    "name": "Logs",
+    "filename": "entities-sentry-sentryemptystate--logs.png",
+    "label": "Entities/Sentry/SentryEmptyState / Logs"
+  },
+  {
+    "id": "screens-sentry-sentrymetricspage--default",
+    "title": "Screens/Sentry/SentryMetricsPage",
+    "name": "Default",
+    "filename": "screens-sentry-sentrymetricspage--default.png",
+    "label": "Screens/Sentry/SentryMetricsPage / Default"
+  },
+  {
+    "id": "shared-codesnippet--default",
+    "title": "Shared/CodeSnippet",
+    "name": "Default",
+    "filename": "shared-codesnippet--default.png",
+    "label": "Shared/CodeSnippet / Default"
+  },
+  {
+    "id": "shared-codesnippet--object",
+    "title": "Shared/CodeSnippet",
+    "name": "Object",
+    "filename": "shared-codesnippet--object.png",
+    "label": "Shared/CodeSnippet / Object"
+  },
+  {
+    "id": "shared-codesnippet--html-string",
+    "title": "Shared/CodeSnippet",
+    "name": "HTML String",
+    "filename": "shared-codesnippet--html-string.png",
+    "label": "Shared/CodeSnippet / HTML String"
+  },
+  {
+    "id": "shared-codesnippet--php-string",
+    "title": "Shared/CodeSnippet",
+    "name": "PHP String",
+    "filename": "shared-codesnippet--php-string.png",
+    "label": "Shared/CodeSnippet / PHP String"
+  },
+  {
+    "id": "shared-codesnippet--file-with-filled-values",
+    "title": "Shared/CodeSnippet",
+    "name": "File With Filled Values",
+    "filename": "shared-codesnippet--file-with-filled-values.png",
+    "label": "Shared/CodeSnippet / File With Filled Values"
+  }
+]
