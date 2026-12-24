@@ -1,0 +1,16 @@
+[
+  {
+    "id": "shared-fields-searchfield--default",
+    "title": "Shared/Fields/SearchField",
+    "name": "Default",
+    "filename": "shared-fields-searchfield--default.png",
+    "label": "Shared/Fields/SearchField / Default"
+  },
+  {
+    "id": "shared-fields-searchfield--with-query",
+    "title": "Shared/Fields/SearchField",
+    "name": "With Query",
+    "filename": "shared-fields-searchfield--with-query.png",
+    "label": "Shared/Fields/SearchField / With Query"
+  }
+]
