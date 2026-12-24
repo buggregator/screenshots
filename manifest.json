@@ -1,0 +1,373 @@
+[
+  {
+    "id": "screens-settings-settingspagecontent--default",
+    "title": "Screens/Settings/SettingsPageContent",
+    "name": "Default",
+    "filename": "screens-settings-settingspagecontent--default.png",
+    "label": "Screens/Settings/SettingsPageContent / Default"
+  },
+  {
+    "id": "widgets-layoutbase--default",
+    "title": "Widgets/LayoutBase",
+    "name": "Default",
+    "filename": "widgets-layoutbase--default.png",
+    "label": "Widgets/LayoutBase / Default"
+  },
+  {
+    "id": "widgets-layoutsidebar--collapsed",
+    "title": "Widgets/LayoutSidebar",
+    "name": "Collapsed",
+    "filename": "widgets-layoutsidebar--collapsed.png",
+    "label": "Widgets/LayoutSidebar / Collapsed"
+  },
+  {
+    "id": "widgets-layoutsidebar--expanded",
+    "title": "Widgets/LayoutSidebar",
+    "name": "Expanded",
+    "filename": "widgets-layoutsidebar--expanded.png",
+    "label": "Widgets/LayoutSidebar / Expanded"
+  },
+  {
+    "id": "widgets-shellcalm--default",
+    "title": "Widgets/ShellCalm",
+    "name": "Default",
+    "filename": "widgets-shellcalm--default.png",
+    "label": "Widgets/ShellCalm / Default"
+  },
+  {
+    "id": "shared-fields-kit--forms",
+    "title": "Reference: Shared/Fields/Kit",
+    "name": "today, dark",
+    "filename": "ref--shared-fields-kit--forms--today-dark.png",
+    "label": "Reference: Shared/Fields/Kit / today, dark"
+  },
+  {
+    "id": "shared-fields-kit--forms",
+    "title": "Reference: Shared/Fields/Kit",
+    "name": "today, light",
+    "filename": "ref--shared-fields-kit--forms--today-light.png",
+    "label": "Reference: Shared/Fields/Kit / today, light"
+  },
+  {
+    "id": "shared-fields-kit--forms",
+    "title": "Reference: Shared/Fields/Kit",
+    "name": "brand, dark",
+    "filename": "ref--shared-fields-kit--forms--brand-dark.png",
+    "label": "Reference: Shared/Fields/Kit / brand, dark"
+  },
+  {
+    "id": "shared-fields-kit--forms",
+    "title": "Reference: Shared/Fields/Kit",
+    "name": "brand, light",
+    "filename": "ref--shared-fields-kit--forms--brand-light.png",
+    "label": "Reference: Shared/Fields/Kit / brand, light"
+  },
+  {
+    "id": "shared-segmentedcontrol--default",
+    "title": "Reference: Shared/SegmentedControl",
+    "name": "today, dark",
+    "filename": "ref--shared-segmentedcontrol--default--today-dark.png",
+    "label": "Reference: Shared/SegmentedControl / today, dark"
+  },
+  {
+    "id": "shared-segmentedcontrol--default",
+    "title": "Reference: Shared/SegmentedControl",
+    "name": "today, light",
+    "filename": "ref--shared-segmentedcontrol--default--today-light.png",
+    "label": "Reference: Shared/SegmentedControl / today, light"
+  },
+  {
+    "id": "shared-segmentedcontrol--default",
+    "title": "Reference: Shared/SegmentedControl",
+    "name": "brand, dark",
+    "filename": "ref--shared-segmentedcontrol--default--brand-dark.png",
+    "label": "Reference: Shared/SegmentedControl / brand, dark"
+  },
+  {
+    "id": "shared-segmentedcontrol--default",
+    "title": "Reference: Shared/SegmentedControl",
+    "name": "brand, light",
+    "filename": "ref--shared-segmentedcontrol--default--brand-light.png",
+    "label": "Reference: Shared/SegmentedControl / brand, light"
+  },
+  {
+    "id": "shared-tabs--default",
+    "title": "Reference: Shared/Tabs",
+    "name": "today, dark",
+    "filename": "ref--shared-tabs--default--today-dark.png",
+    "label": "Reference: Shared/Tabs / today, dark"
+  },
+  {
+    "id": "shared-tabs--default",
+    "title": "Reference: Shared/Tabs",
+    "name": "today, light",
+    "filename": "ref--shared-tabs--default--today-light.png",
+    "label": "Reference: Shared/Tabs / today, light"
+  },
+  {
+    "id": "shared-tabs--default",
+    "title": "Reference: Shared/Tabs",
+    "name": "brand, dark",
+    "filename": "ref--shared-tabs--default--brand-dark.png",
+    "label": "Reference: Shared/Tabs / brand, dark"
+  },
+  {
+    "id": "shared-tabs--default",
+    "title": "Reference: Shared/Tabs",
+    "name": "brand, light",
+    "filename": "ref--shared-tabs--default--brand-light.png",
+    "label": "Reference: Shared/Tabs / brand, light"
+  },
+  {
+    "id": "shared-tablebase--default",
+    "title": "Reference: Shared/TableBase",
+    "name": "today, dark",
+    "filename": "ref--shared-tablebase--default--today-dark.png",
+    "label": "Reference: Shared/TableBase / today, dark"
+  },
+  {
+    "id": "shared-tablebase--default",
+    "title": "Reference: Shared/TableBase",
+    "name": "today, light",
+    "filename": "ref--shared-tablebase--default--today-light.png",
+    "label": "Reference: Shared/TableBase / today, light"
+  },
+  {
+    "id": "shared-tablebase--default",
+    "title": "Reference: Shared/TableBase",
+    "name": "brand, dark",
+    "filename": "ref--shared-tablebase--default--brand-dark.png",
+    "label": "Reference: Shared/TableBase / brand, dark"
+  },
+  {
+    "id": "shared-tablebase--default",
+    "title": "Reference: Shared/TableBase",
+    "name": "brand, light",
+    "filename": "ref--shared-tablebase--default--brand-light.png",
+    "label": "Reference: Shared/TableBase / brand, light"
+  },
+  {
+    "id": "shared-codelines--default",
+    "title": "Reference: Shared/CodeLines",
+    "name": "today, dark",
+    "filename": "ref--shared-codelines--default--today-dark.png",
+    "label": "Reference: Shared/CodeLines / today, dark"
+  },
+  {
+    "id": "shared-codelines--default",
+    "title": "Reference: Shared/CodeLines",
+    "name": "today, light",
+    "filename": "ref--shared-codelines--default--today-light.png",
+    "label": "Reference: Shared/CodeLines / today, light"
+  },
+  {
+    "id": "shared-codelines--default",
+    "title": "Reference: Shared/CodeLines",
+    "name": "brand, dark",
+    "filename": "ref--shared-codelines--default--brand-dark.png",
+    "label": "Reference: Shared/CodeLines / brand, dark"
+  },
+  {
+    "id": "shared-codelines--default",
+    "title": "Reference: Shared/CodeLines",
+    "name": "brand, light",
+    "filename": "ref--shared-codelines--default--brand-light.png",
+    "label": "Reference: Shared/CodeLines / brand, light"
+  },
+  {
+    "id": "shared-statuspanel--load-error",
+    "title": "Reference: Shared/StatusPanel",
+    "name": "today, dark",
+    "filename": "ref--shared-statuspanel--load-error--today-dark.png",
+    "label": "Reference: Shared/StatusPanel / today, dark"
+  },
+  {
+    "id": "shared-statuspanel--load-error",
+    "title": "Reference: Shared/StatusPanel",
+    "name": "today, light",
+    "filename": "ref--shared-statuspanel--load-error--today-light.png",
+    "label": "Reference: Shared/StatusPanel / today, light"
+  },
+  {
+    "id": "shared-statuspanel--load-error",
+    "title": "Reference: Shared/StatusPanel",
+    "name": "brand, dark",
+    "filename": "ref--shared-statuspanel--load-error--brand-dark.png",
+    "label": "Reference: Shared/StatusPanel / brand, dark"
+  },
+  {
+    "id": "shared-statuspanel--load-error",
+    "title": "Reference: Shared/StatusPanel",
+    "name": "brand, light",
+    "filename": "ref--shared-statuspanel--load-error--brand-light.png",
+    "label": "Reference: Shared/StatusPanel / brand, light"
+  },
+  {
+    "id": "widgets-layoutsidebar--collapsed",
+    "title": "Reference: Widgets/LayoutSidebar",
+    "name": "today, dark",
+    "filename": "ref--widgets-layoutsidebar--collapsed--today-dark.png",
+    "label": "Reference: Widgets/LayoutSidebar / today, dark"
+  },
+  {
+    "id": "widgets-layoutsidebar--collapsed",
+    "title": "Reference: Widgets/LayoutSidebar",
+    "name": "today, light",
+    "filename": "ref--widgets-layoutsidebar--collapsed--today-light.png",
+    "label": "Reference: Widgets/LayoutSidebar / today, light"
+  },
+  {
+    "id": "widgets-layoutsidebar--collapsed",
+    "title": "Reference: Widgets/LayoutSidebar",
+    "name": "brand, dark",
+    "filename": "ref--widgets-layoutsidebar--collapsed--brand-dark.png",
+    "label": "Reference: Widgets/LayoutSidebar / brand, dark"
+  },
+  {
+    "id": "widgets-layoutsidebar--collapsed",
+    "title": "Reference: Widgets/LayoutSidebar",
+    "name": "brand, light",
+    "filename": "ref--widgets-layoutsidebar--collapsed--brand-light.png",
+    "label": "Reference: Widgets/LayoutSidebar / brand, light"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-common",
+    "title": "Reference: Entities/Sentry/SentryPage",
+    "name": "today, dark",
+    "filename": "ref--entities-sentry-sentrypage--page-common--today-dark.png",
+    "label": "Reference: Entities/Sentry/SentryPage / today, dark"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-common",
+    "title": "Reference: Entities/Sentry/SentryPage",
+    "name": "today, light",
+    "filename": "ref--entities-sentry-sentrypage--page-common--today-light.png",
+    "label": "Reference: Entities/Sentry/SentryPage / today, light"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-common",
+    "title": "Reference: Entities/Sentry/SentryPage",
+    "name": "brand, dark",
+    "filename": "ref--entities-sentry-sentrypage--page-common--brand-dark.png",
+    "label": "Reference: Entities/Sentry/SentryPage / brand, dark"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-common",
+    "title": "Reference: Entities/Sentry/SentryPage",
+    "name": "brand, light",
+    "filename": "ref--entities-sentry-sentrypage--page-common--brand-light.png",
+    "label": "Reference: Entities/Sentry/SentryPage / brand, light"
+  },
+  {
+    "id": "entities-sentry-tracewaterfall--default",
+    "title": "Reference: Entities/Sentry/TraceWaterfall",
+    "name": "today, dark",
+    "filename": "ref--entities-sentry-tracewaterfall--default--today-dark.png",
+    "label": "Reference: Entities/Sentry/TraceWaterfall / today, dark"
+  },
+  {
+    "id": "entities-sentry-tracewaterfall--default",
+    "title": "Reference: Entities/Sentry/TraceWaterfall",
+    "name": "today, light",
+    "filename": "ref--entities-sentry-tracewaterfall--default--today-light.png",
+    "label": "Reference: Entities/Sentry/TraceWaterfall / today, light"
+  },
+  {
+    "id": "entities-sentry-tracewaterfall--default",
+    "title": "Reference: Entities/Sentry/TraceWaterfall",
+    "name": "brand, dark",
+    "filename": "ref--entities-sentry-tracewaterfall--default--brand-dark.png",
+    "label": "Reference: Entities/Sentry/TraceWaterfall / brand, dark"
+  },
+  {
+    "id": "entities-sentry-tracewaterfall--default",
+    "title": "Reference: Entities/Sentry/TraceWaterfall",
+    "name": "brand, light",
+    "filename": "ref--entities-sentry-tracewaterfall--default--brand-light.png",
+    "label": "Reference: Entities/Sentry/TraceWaterfall / brand, light"
+  },
+  {
+    "id": "entities-smtp-smtppage--default",
+    "title": "Reference: Entities/SMTP/SmtpPage",
+    "name": "today, dark",
+    "filename": "ref--entities-smtp-smtppage--default--today-dark.png",
+    "label": "Reference: Entities/SMTP/SmtpPage / today, dark"
+  },
+  {
+    "id": "entities-smtp-smtppage--default",
+    "title": "Reference: Entities/SMTP/SmtpPage",
+    "name": "today, light",
+    "filename": "ref--entities-smtp-smtppage--default--today-light.png",
+    "label": "Reference: Entities/SMTP/SmtpPage / today, light"
+  },
+  {
+    "id": "entities-smtp-smtppage--default",
+    "title": "Reference: Entities/SMTP/SmtpPage",
+    "name": "brand, dark",
+    "filename": "ref--entities-smtp-smtppage--default--brand-dark.png",
+    "label": "Reference: Entities/SMTP/SmtpPage / brand, dark"
+  },
+  {
+    "id": "entities-smtp-smtppage--default",
+    "title": "Reference: Entities/SMTP/SmtpPage",
+    "name": "brand, light",
+    "filename": "ref--entities-smtp-smtppage--default--brand-light.png",
+    "label": "Reference: Entities/SMTP/SmtpPage / brand, light"
+  },
+  {
+    "id": "entities-httpdump-httpdumppage--default",
+    "title": "Reference: Entities/HttpDump/HttpDumpPage",
+    "name": "today, dark",
+    "filename": "ref--entities-httpdump-httpdumppage--default--today-dark.png",
+    "label": "Reference: Entities/HttpDump/HttpDumpPage / today, dark"
+  },
+  {
+    "id": "entities-httpdump-httpdumppage--default",
+    "title": "Reference: Entities/HttpDump/HttpDumpPage",
+    "name": "today, light",
+    "filename": "ref--entities-httpdump-httpdumppage--default--today-light.png",
+    "label": "Reference: Entities/HttpDump/HttpDumpPage / today, light"
+  },
+  {
+    "id": "entities-httpdump-httpdumppage--default",
+    "title": "Reference: Entities/HttpDump/HttpDumpPage",
+    "name": "brand, dark",
+    "filename": "ref--entities-httpdump-httpdumppage--default--brand-dark.png",
+    "label": "Reference: Entities/HttpDump/HttpDumpPage / brand, dark"
+  },
+  {
+    "id": "entities-httpdump-httpdumppage--default",
+    "title": "Reference: Entities/HttpDump/HttpDumpPage",
+    "name": "brand, light",
+    "filename": "ref--entities-httpdump-httpdumppage--default--brand-light.png",
+    "label": "Reference: Entities/HttpDump/HttpDumpPage / brand, light"
+  },
+  {
+    "id": "screens-settings-settingspage--default",
+    "title": "Reference: Screens/Settings/SettingsPage",
+    "name": "today, dark",
+    "filename": "ref--screens-settings-settingspage--default--today-dark.png",
+    "label": "Reference: Screens/Settings/SettingsPage / today, dark"
+  },
+  {
+    "id": "screens-settings-settingspage--default",
+    "title": "Reference: Screens/Settings/SettingsPage",
+    "name": "today, light",
+    "filename": "ref--screens-settings-settingspage--default--today-light.png",
+    "label": "Reference: Screens/Settings/SettingsPage / today, light"
+  },
+  {
+    "id": "screens-settings-settingspage--default",
+    "title": "Reference: Screens/Settings/SettingsPage",
+    "name": "brand, dark",
+    "filename": "ref--screens-settings-settingspage--default--brand-dark.png",
+    "label": "Reference: Screens/Settings/SettingsPage / brand, dark"
+  },
+  {
+    "id": "screens-settings-settingspage--default",
+    "title": "Reference: Screens/Settings/SettingsPage",
+    "name": "brand, light",
+    "filename": "ref--screens-settings-settingspage--default--brand-light.png",
+    "label": "Reference: Screens/Settings/SettingsPage / brand, light"
+  }
+]
