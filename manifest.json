@@ -1,0 +1,163 @@
+[
+  {
+    "id": "entities-genai-callindex--default",
+    "title": "Entities/GenAI/CallIndex",
+    "name": "Default",
+    "filename": "entities-genai-callindex--default.png",
+    "label": "Entities/GenAI/CallIndex / Default"
+  },
+  {
+    "id": "entities-genai-chattable--default",
+    "title": "Entities/GenAI/ChatTable",
+    "name": "Default",
+    "filename": "entities-genai-chattable--default.png",
+    "label": "Entities/GenAI/ChatTable / Default"
+  },
+  {
+    "id": "entities-genai-genailabel--default",
+    "title": "Entities/GenAI/GenaiLabel",
+    "name": "Default",
+    "filename": "entities-genai-genailabel--default.png",
+    "label": "Entities/GenAI/GenaiLabel / Default"
+  },
+  {
+    "id": "entities-genai-genailabel--failed",
+    "title": "Entities/GenAI/GenaiLabel",
+    "name": "Failed",
+    "filename": "entities-genai-genailabel--failed.png",
+    "label": "Entities/GenAI/GenaiLabel / Failed"
+  },
+  {
+    "id": "entities-genai-genailabel--warning",
+    "title": "Entities/GenAI/GenaiLabel",
+    "name": "Warning",
+    "filename": "entities-genai-genailabel--warning.png",
+    "label": "Entities/GenAI/GenaiLabel / Warning"
+  },
+  {
+    "id": "entities-genai-genailabel--tool",
+    "title": "Entities/GenAI/GenaiLabel",
+    "name": "Tool",
+    "filename": "entities-genai-genailabel--tool.png",
+    "label": "Entities/GenAI/GenaiLabel / Tool"
+  },
+  {
+    "id": "entities-genai-genailabel--new",
+    "title": "Entities/GenAI/GenaiLabel",
+    "name": "New",
+    "filename": "entities-genai-genailabel--new.png",
+    "label": "Entities/GenAI/GenaiLabel / New"
+  },
+  {
+    "id": "entities-genai-modeltable--default",
+    "title": "Entities/GenAI/ModelTable",
+    "name": "Default",
+    "filename": "entities-genai-modeltable--default.png",
+    "label": "Entities/GenAI/ModelTable / Default"
+  },
+  {
+    "id": "entities-genai-modeltable--few-models",
+    "title": "Entities/GenAI/ModelTable",
+    "name": "Few Models",
+    "filename": "entities-genai-modeltable--few-models.png",
+    "label": "Entities/GenAI/ModelTable / Few Models"
+  },
+  {
+    "id": "entities-genai-runtimeline--default",
+    "title": "Entities/GenAI/RunTimeline",
+    "name": "Default",
+    "filename": "entities-genai-runtimeline--default.png",
+    "label": "Entities/GenAI/RunTimeline / Default"
+  },
+  {
+    "id": "entities-genai-runtimeline--no-tool-spans",
+    "title": "Entities/GenAI/RunTimeline",
+    "name": "No Tool Spans",
+    "filename": "entities-genai-runtimeline--no-tool-spans.png",
+    "label": "Entities/GenAI/RunTimeline / No Tool Spans"
+  },
+  {
+    "id": "entities-genai-totalsstrip--default",
+    "title": "Entities/GenAI/TotalsStrip",
+    "name": "Default",
+    "filename": "entities-genai-totalsstrip--default.png",
+    "label": "Entities/GenAI/TotalsStrip / Default"
+  },
+  {
+    "id": "entities-genai-totalsstrip--no-prices",
+    "title": "Entities/GenAI/TotalsStrip",
+    "name": "No Prices",
+    "filename": "entities-genai-totalsstrip--no-prices.png",
+    "label": "Entities/GenAI/TotalsStrip / No Prices"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--default",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Default",
+    "filename": "screens-llmcalls-callpanel--default.png",
+    "label": "Screens/LlmCalls/CallPanel / Default"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--tools",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Tools",
+    "filename": "screens-llmcalls-callpanel--tools.png",
+    "label": "Screens/LlmCalls/CallPanel / Tools"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--messages",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Messages",
+    "filename": "screens-llmcalls-callpanel--messages.png",
+    "label": "Screens/LlmCalls/CallPanel / Messages"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--single",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Single",
+    "filename": "screens-llmcalls-callpanel--single.png",
+    "label": "Screens/LlmCalls/CallPanel / Single"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--run",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Run",
+    "filename": "screens-llmcalls-callpanel--run.png",
+    "label": "Screens/LlmCalls/CallPanel / Run"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--loading",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Loading",
+    "filename": "screens-llmcalls-callpanel--loading.png",
+    "label": "Screens/LlmCalls/CallPanel / Loading"
+  },
+  {
+    "id": "screens-llmcalls-callpanel--failed",
+    "title": "Screens/LlmCalls/CallPanel",
+    "name": "Failed",
+    "filename": "screens-llmcalls-callpanel--failed.png",
+    "label": "Screens/LlmCalls/CallPanel / Failed"
+  },
+  {
+    "id": "screens-llmcalls-llmcallspage--default",
+    "title": "Screens/LlmCalls/LlmCallsPage",
+    "name": "Default",
+    "filename": "screens-llmcalls-llmcallspage--default.png",
+    "label": "Screens/LlmCalls/LlmCallsPage / Default"
+  },
+  {
+    "id": "screens-llmcalls-llmcallspage--empty",
+    "title": "Screens/LlmCalls/LlmCallsPage",
+    "name": "Empty",
+    "filename": "screens-llmcalls-llmcallspage--empty.png",
+    "label": "Screens/LlmCalls/LlmCallsPage / Empty"
+  },
+  {
+    "id": "screens-llmcalls-llmcallspage--failed",
+    "title": "Screens/LlmCalls/LlmCallsPage",
+    "name": "Failed",
+    "filename": "screens-llmcalls-llmcallspage--failed.png",
+    "label": "Screens/LlmCalls/LlmCallsPage / Failed"
+  }
+]
