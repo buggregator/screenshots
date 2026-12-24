@@ -1,0 +1,37 @@
+[
+  {
+    "id": "screens-metrics-metricspage--with-data",
+    "title": "Screens/Metrics/MetricsPage",
+    "name": "With Data",
+    "filename": "screens-metrics-metricspage--with-data.png",
+    "label": "Screens/Metrics/MetricsPage / With Data"
+  },
+  {
+    "id": "screens-metrics-metricspage--empty",
+    "title": "Screens/Metrics/MetricsPage",
+    "name": "Empty",
+    "filename": "screens-metrics-metricspage--empty.png",
+    "label": "Screens/Metrics/MetricsPage / Empty"
+  },
+  {
+    "id": "screens-sentry-sentrymetricspage--default",
+    "title": "Screens/Sentry/SentryMetricsPage",
+    "name": "Default",
+    "filename": "screens-sentry-sentrymetricspage--default.png",
+    "label": "Screens/Sentry/SentryMetricsPage / Default"
+  },
+  {
+    "id": "shared-timechart--percentiles",
+    "title": "Shared/TimeChart",
+    "name": "Percentiles",
+    "filename": "shared-timechart--percentiles.png",
+    "label": "Shared/TimeChart / Percentiles"
+  },
+  {
+    "id": "shared-timechart--bars",
+    "title": "Shared/TimeChart",
+    "name": "Bars",
+    "filename": "shared-timechart--bars.png",
+    "label": "Shared/TimeChart / Bars"
+  }
+]
