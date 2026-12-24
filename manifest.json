@@ -1,0 +1,135 @@
+[
+  {
+    "id": "entities-sms-previewcard--twilio",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Twilio",
+    "filename": "entities-sms-previewcard--twilio.png",
+    "label": "Entities/SMS/PreviewCard / Twilio"
+  },
+  {
+    "id": "entities-sms-previewcard--vonage",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Vonage",
+    "filename": "entities-sms-previewcard--vonage.png",
+    "label": "Entities/SMS/PreviewCard / Vonage"
+  },
+  {
+    "id": "entities-sms-previewcard--generic",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Generic",
+    "filename": "entities-sms-previewcard--generic.png",
+    "label": "Entities/SMS/PreviewCard / Generic"
+  },
+  {
+    "id": "entities-sms-previewcard--twilio-with-warnings",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Twilio With Warnings",
+    "filename": "entities-sms-previewcard--twilio-with-warnings.png",
+    "label": "Entities/SMS/PreviewCard / Twilio With Warnings"
+  },
+  {
+    "id": "entities-sms-previewcard--vonage-with-warnings",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Vonage With Warnings",
+    "filename": "entities-sms-previewcard--vonage-with-warnings.png",
+    "label": "Entities/SMS/PreviewCard / Vonage With Warnings"
+  },
+  {
+    "id": "entities-sms-previewcard--code-cut-off",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Code Cut Off",
+    "filename": "entities-sms-previewcard--code-cut-off.png",
+    "label": "Entities/SMS/PreviewCard / Code Cut Off"
+  },
+  {
+    "id": "entities-sms-previewcard--several-parts",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Several Parts",
+    "filename": "entities-sms-previewcard--several-parts.png",
+    "label": "Entities/SMS/PreviewCard / Several Parts"
+  },
+  {
+    "id": "entities-sms-previewcard--template-not-filled",
+    "title": "Entities/SMS/PreviewCard",
+    "name": "Template Not Filled",
+    "filename": "entities-sms-previewcard--template-not-filled.png",
+    "label": "Entities/SMS/PreviewCard / Template Not Filled"
+  },
+  {
+    "id": "entities-sms-smspage--twilio",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Twilio",
+    "filename": "entities-sms-smspage--twilio.png",
+    "label": "Entities/SMS/SmsPage / Twilio"
+  },
+  {
+    "id": "entities-sms-smspage--vonage",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Vonage",
+    "filename": "entities-sms-smspage--vonage.png",
+    "label": "Entities/SMS/SmsPage / Vonage"
+  },
+  {
+    "id": "entities-sms-smspage--generic",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Generic",
+    "filename": "entities-sms-smspage--generic.png",
+    "label": "Entities/SMS/SmsPage / Generic"
+  },
+  {
+    "id": "entities-sms-smspage--twilio-with-warnings",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Twilio With Warnings",
+    "filename": "entities-sms-smspage--twilio-with-warnings.png",
+    "label": "Entities/SMS/SmsPage / Twilio With Warnings"
+  },
+  {
+    "id": "entities-sms-smspage--vonage-with-warnings",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Vonage With Warnings",
+    "filename": "entities-sms-smspage--vonage-with-warnings.png",
+    "label": "Entities/SMS/SmsPage / Vonage With Warnings"
+  },
+  {
+    "id": "entities-sms-smspage--code-cut-off",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Code Cut Off",
+    "filename": "entities-sms-smspage--code-cut-off.png",
+    "label": "Entities/SMS/SmsPage / Code Cut Off"
+  },
+  {
+    "id": "entities-sms-smspage--several-parts",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Several Parts",
+    "filename": "entities-sms-smspage--several-parts.png",
+    "label": "Entities/SMS/SmsPage / Several Parts"
+  },
+  {
+    "id": "entities-sms-smspage--template-not-filled",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Template Not Filled",
+    "filename": "entities-sms-smspage--template-not-filled.png",
+    "label": "Entities/SMS/SmsPage / Template Not Filled"
+  },
+  {
+    "id": "shared-eventnote--default",
+    "title": "Shared/EventNote",
+    "name": "Default",
+    "filename": "shared-eventnote--default.png",
+    "label": "Shared/EventNote / Default"
+  },
+  {
+    "id": "shared-eventnote--warning",
+    "title": "Shared/EventNote",
+    "name": "Warning",
+    "filename": "shared-eventnote--warning.png",
+    "label": "Shared/EventNote / Warning"
+  },
+  {
+    "id": "shared-eventnote--failure",
+    "title": "Shared/EventNote",
+    "name": "Failure",
+    "filename": "shared-eventnote--failure.png",
+    "label": "Shared/EventNote / Failure"
+  }
+]
