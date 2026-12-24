@@ -1,0 +1,317 @@
+[
+  {
+    "id": "entities-sentry-sentryexceptionframe--frame",
+    "title": "Entities/Sentry/SentryExceptionFrame",
+    "name": "Frame",
+    "filename": "entities-sentry-sentryexceptionframe--frame.png",
+    "label": "Entities/Sentry/SentryExceptionFrame / Frame"
+  },
+  {
+    "id": "entities-sentry-sentryexceptionframe--vars-only-no-source",
+    "title": "Entities/Sentry/SentryExceptionFrame",
+    "name": "Vars Only No Source",
+    "filename": "entities-sentry-sentryexceptionframe--vars-only-no-source.png",
+    "label": "Entities/Sentry/SentryExceptionFrame / Vars Only No Source"
+  },
+  {
+    "id": "entities-sentry-sentryexceptionframe--bare",
+    "title": "Entities/Sentry/SentryExceptionFrame",
+    "name": "Bare",
+    "filename": "entities-sentry-sentryexceptionframe--bare.png",
+    "label": "Entities/Sentry/SentryExceptionFrame / Bare"
+  },
+  {
+    "id": "entities-sentry-sentryexception--exception",
+    "title": "Entities/Sentry/SentryException",
+    "name": "Exception",
+    "filename": "entities-sentry-sentryexception--exception.png",
+    "label": "Entities/Sentry/SentryException / Exception"
+  },
+  {
+    "id": "entities-sentry-sentrypagebreadcrumbs--laravel",
+    "title": "Entities/Sentry/SentryPageBreadcrumbs",
+    "name": "Laravel",
+    "filename": "entities-sentry-sentrypagebreadcrumbs--laravel.png",
+    "label": "Entities/Sentry/SentryPageBreadcrumbs / Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypagebreadcrumbs--spiral",
+    "title": "Entities/Sentry/SentryPageBreadcrumbs",
+    "name": "Spiral",
+    "filename": "entities-sentry-sentrypagebreadcrumbs--spiral.png",
+    "label": "Entities/Sentry/SentryPageBreadcrumbs / Spiral"
+  },
+  {
+    "id": "entities-sentry-sentrypagedevice--device",
+    "title": "Entities/Sentry/SentryPageDevice",
+    "name": "Device",
+    "filename": "entities-sentry-sentrypagedevice--device.png",
+    "label": "Entities/Sentry/SentryPageDevice / Device"
+  },
+  {
+    "id": "entities-sentry-sentrypageextra--laravel",
+    "title": "Entities/Sentry/SentryPageExtra",
+    "name": "Laravel",
+    "filename": "entities-sentry-sentrypageextra--laravel.png",
+    "label": "Entities/Sentry/SentryPageExtra / Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypageextra--spiral",
+    "title": "Entities/Sentry/SentryPageExtra",
+    "name": "Spiral",
+    "filename": "entities-sentry-sentrypageextra--spiral.png",
+    "label": "Entities/Sentry/SentryPageExtra / Spiral"
+  },
+  {
+    "id": "entities-sentry-sentrypagemodules--default",
+    "title": "Entities/Sentry/SentryPageModules",
+    "name": "Default",
+    "filename": "entities-sentry-sentrypagemodules--default.png",
+    "label": "Entities/Sentry/SentryPageModules / Default"
+  },
+  {
+    "id": "entities-sentry-sentrypagemodules--python",
+    "title": "Entities/Sentry/SentryPageModules",
+    "name": "Python",
+    "filename": "entities-sentry-sentrypagemodules--python.png",
+    "label": "Entities/Sentry/SentryPageModules / Python"
+  },
+  {
+    "id": "entities-sentry-sentrypagerequest--laravel",
+    "title": "Entities/Sentry/SentryPageRequest",
+    "name": "Laravel",
+    "filename": "entities-sentry-sentrypagerequest--laravel.png",
+    "label": "Entities/Sentry/SentryPageRequest / Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypagesdk--java-script-browser",
+    "title": "Entities/Sentry/SentryPageSdk",
+    "name": "Java Script Browser",
+    "filename": "entities-sentry-sentrypagesdk--java-script-browser.png",
+    "label": "Entities/Sentry/SentryPageSdk / Java Script Browser"
+  },
+  {
+    "id": "entities-sentry-sentrypagesdk--php-laravel",
+    "title": "Entities/Sentry/SentryPageSdk",
+    "name": "PHP Laravel",
+    "filename": "entities-sentry-sentrypagesdk--php-laravel.png",
+    "label": "Entities/Sentry/SentryPageSdk / PHP Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-common",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Common",
+    "filename": "entities-sentry-sentrypage--page-common.png",
+    "label": "Entities/Sentry/SentryPage / Page Common"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-event",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Event",
+    "filename": "entities-sentry-sentrypage--page-event.png",
+    "label": "Entities/Sentry/SentryPage / Page Event"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-laravel",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Laravel",
+    "filename": "entities-sentry-sentrypage--page-laravel.png",
+    "label": "Entities/Sentry/SentryPage / Page Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-spiral",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Spiral",
+    "filename": "entities-sentry-sentrypage--page-spiral.png",
+    "label": "Entities/Sentry/SentryPage / Page Spiral"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-js",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page JS",
+    "filename": "entities-sentry-sentrypage--page-js.png",
+    "label": "Entities/Sentry/SentryPage / Page JS"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-js-message",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page JS Message",
+    "filename": "entities-sentry-sentrypage--page-js-message.png",
+    "label": "Entities/Sentry/SentryPage / Page JS Message"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-python",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Python",
+    "filename": "entities-sentry-sentrypage--page-python.png",
+    "label": "Entities/Sentry/SentryPage / Page Python"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-python-log",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Python Log",
+    "filename": "entities-sentry-sentrypage--page-python-log.png",
+    "label": "Entities/Sentry/SentryPage / Page Python Log"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-minimal-error-no-trace",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Minimal Error No Trace",
+    "filename": "entities-sentry-sentrypage--page-minimal-error-no-trace.png",
+    "label": "Entities/Sentry/SentryPage / Page Minimal Error No Trace"
+  },
+  {
+    "id": "widgets-eventcardmapper--default",
+    "title": "Widgets/EventCardMapper",
+    "name": "Default",
+    "filename": "widgets-eventcardmapper--default.png",
+    "label": "Widgets/EventCardMapper / Default"
+  },
+  {
+    "id": "widgets-eventcardmapper--monolog",
+    "title": "Widgets/EventCardMapper",
+    "name": "Monolog",
+    "filename": "widgets-eventcardmapper--monolog.png",
+    "label": "Widgets/EventCardMapper / Monolog"
+  },
+  {
+    "id": "widgets-eventcardmapper--sentry",
+    "title": "Widgets/EventCardMapper",
+    "name": "Sentry",
+    "filename": "widgets-eventcardmapper--sentry.png",
+    "label": "Widgets/EventCardMapper / Sentry"
+  },
+  {
+    "id": "widgets-eventcardmapper--smtp",
+    "title": "Widgets/EventCardMapper",
+    "name": "Smtp",
+    "filename": "widgets-eventcardmapper--smtp.png",
+    "label": "Widgets/EventCardMapper / Smtp"
+  },
+  {
+    "id": "widgets-eventcardmapper--var-dump",
+    "title": "Widgets/EventCardMapper",
+    "name": "Var Dump",
+    "filename": "widgets-eventcardmapper--var-dump.png",
+    "label": "Widgets/EventCardMapper / Var Dump"
+  },
+  {
+    "id": "widgets-eventcardmapper--profiler",
+    "title": "Widgets/EventCardMapper",
+    "name": "Profiler",
+    "filename": "widgets-eventcardmapper--profiler.png",
+    "label": "Widgets/EventCardMapper / Profiler"
+  },
+  {
+    "id": "widgets-eventcardmapper--inspector",
+    "title": "Widgets/EventCardMapper",
+    "name": "Inspector",
+    "filename": "widgets-eventcardmapper--inspector.png",
+    "label": "Widgets/EventCardMapper / Inspector"
+  },
+  {
+    "id": "widgets-eventcardmapper--http-dump",
+    "title": "Widgets/EventCardMapper",
+    "name": "Http Dump",
+    "filename": "widgets-eventcardmapper--http-dump.png",
+    "label": "Widgets/EventCardMapper / Http Dump"
+  },
+  {
+    "id": "widgets-eventcardmapper--sms",
+    "title": "Widgets/EventCardMapper",
+    "name": "Sms",
+    "filename": "widgets-eventcardmapper--sms.png",
+    "label": "Widgets/EventCardMapper / Sms"
+  },
+  {
+    "id": "widgets-eventcardmapper--sms-with-warnings",
+    "title": "Widgets/EventCardMapper",
+    "name": "Sms With Warnings",
+    "filename": "widgets-eventcardmapper--sms-with-warnings.png",
+    "label": "Widgets/EventCardMapper / Sms With Warnings"
+  },
+  {
+    "id": "widgets-eventcardmapper--broadcast",
+    "title": "Widgets/EventCardMapper",
+    "name": "Broadcast",
+    "filename": "widgets-eventcardmapper--broadcast.png",
+    "label": "Widgets/EventCardMapper / Broadcast"
+  },
+  {
+    "id": "widgets-eventcardmapper--broadcast-with-problems",
+    "title": "Widgets/EventCardMapper",
+    "name": "Broadcast With Problems",
+    "filename": "widgets-eventcardmapper--broadcast-with-problems.png",
+    "label": "Widgets/EventCardMapper / Broadcast With Problems"
+  },
+  {
+    "id": "widgets-eventcardmapper--events-list",
+    "title": "Widgets/EventCardMapper",
+    "name": "Events List",
+    "filename": "widgets-eventcardmapper--events-list.png",
+    "label": "Widgets/EventCardMapper / Events List"
+  },
+  {
+    "id": "widgets-eventcardmapper--events-list-virtual",
+    "title": "Widgets/EventCardMapper",
+    "name": "Events List Virtual",
+    "filename": "widgets-eventcardmapper--events-list-virtual.png",
+    "label": "Widgets/EventCardMapper / Events List Virtual"
+  },
+  {
+    "id": "widgets-eventspagemapper--default",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Default",
+    "filename": "widgets-eventspagemapper--default.png",
+    "label": "Widgets/EventsPageMapper / Default"
+  },
+  {
+    "id": "widgets-eventspagemapper--monolog",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Monolog",
+    "filename": "widgets-eventspagemapper--monolog.png",
+    "label": "Widgets/EventsPageMapper / Monolog"
+  },
+  {
+    "id": "widgets-eventspagemapper--sentry",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Sentry",
+    "filename": "widgets-eventspagemapper--sentry.png",
+    "label": "Widgets/EventsPageMapper / Sentry"
+  },
+  {
+    "id": "widgets-eventspagemapper--smtp",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Smtp",
+    "filename": "widgets-eventspagemapper--smtp.png",
+    "label": "Widgets/EventsPageMapper / Smtp"
+  },
+  {
+    "id": "widgets-eventspagemapper--var-dump",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Var Dump",
+    "filename": "widgets-eventspagemapper--var-dump.png",
+    "label": "Widgets/EventsPageMapper / Var Dump"
+  },
+  {
+    "id": "widgets-eventspagemapper--profiler",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Profiler",
+    "filename": "widgets-eventspagemapper--profiler.png",
+    "label": "Widgets/EventsPageMapper / Profiler"
+  },
+  {
+    "id": "widgets-eventspagemapper--inspector",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Inspector",
+    "filename": "widgets-eventspagemapper--inspector.png",
+    "label": "Widgets/EventsPageMapper / Inspector"
+  },
+  {
+    "id": "widgets-eventspagemapper--http-dump",
+    "title": "Widgets/EventsPageMapper",
+    "name": "Http Dump",
+    "filename": "widgets-eventspagemapper--http-dump.png",
+    "label": "Widgets/EventsPageMapper / Http Dump"
+  }
+]
