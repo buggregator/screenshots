@@ -1,0 +1,16 @@
+[
+  {
+    "id": "entities-xdebugtrace-previewcard--request",
+    "title": "Entities/XdebugTrace/PreviewCard",
+    "name": "Request",
+    "filename": "entities-xdebugtrace-previewcard--request.png",
+    "label": "Entities/XdebugTrace/PreviewCard / Request"
+  },
+  {
+    "id": "entities-xdebugtrace-previewcard--cut-command",
+    "title": "Entities/XdebugTrace/PreviewCard",
+    "name": "Cut Command",
+    "filename": "entities-xdebugtrace-previewcard--cut-command.png",
+    "label": "Entities/XdebugTrace/PreviewCard / Cut Command"
+  }
+]
