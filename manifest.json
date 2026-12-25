@@ -1,0 +1,233 @@
+[
+  {
+    "id": "entities-inspector-inspectorpage--default",
+    "title": "Entities/Inspector/InspectorPage",
+    "name": "Default",
+    "filename": "entities-inspector-inspectorpage--default.png",
+    "label": "Entities/Inspector/InspectorPage / Default"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--unhandled",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Unhandled",
+    "filename": "entities-sentry-sentryexceptiongroupcard--unhandled.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Unhandled"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--handled",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Handled",
+    "filename": "entities-sentry-sentryexceptiongroupcard--handled.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Handled"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--single-occurrence",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Single Occurrence",
+    "filename": "entities-sentry-sentryexceptiongroupcard--single-occurrence.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Single Occurrence"
+  },
+  {
+    "id": "entities-sentry-sentryexceptiongroupcard--long-class-name",
+    "title": "Entities/Sentry/SentryExceptionGroupCard",
+    "name": "Long Class Name",
+    "filename": "entities-sentry-sentryexceptiongroupcard--long-class-name.png",
+    "label": "Entities/Sentry/SentryExceptionGroupCard / Long Class Name"
+  },
+  {
+    "id": "entities-sentry-sentrylogrow--info",
+    "title": "Entities/Sentry/SentryLogRow",
+    "name": "Info",
+    "filename": "entities-sentry-sentrylogrow--info.png",
+    "label": "Entities/Sentry/SentryLogRow / Info"
+  },
+  {
+    "id": "entities-sentry-sentrylogrow--warning",
+    "title": "Entities/Sentry/SentryLogRow",
+    "name": "Warning",
+    "filename": "entities-sentry-sentrylogrow--warning.png",
+    "label": "Entities/Sentry/SentryLogRow / Warning"
+  },
+  {
+    "id": "entities-sentry-sentrylogrow--error",
+    "title": "Entities/Sentry/SentryLogRow",
+    "name": "Error",
+    "filename": "entities-sentry-sentrylogrow--error.png",
+    "label": "Entities/Sentry/SentryLogRow / Error"
+  },
+  {
+    "id": "entities-sentry-sentrylogrow--debug",
+    "title": "Entities/Sentry/SentryLogRow",
+    "name": "Debug",
+    "filename": "entities-sentry-sentrylogrow--debug.png",
+    "label": "Entities/Sentry/SentryLogRow / Debug"
+  },
+  {
+    "id": "entities-sentry-sentrypagebreadcrumbs--laravel",
+    "title": "Entities/Sentry/SentryPageBreadcrumbs",
+    "name": "Laravel",
+    "filename": "entities-sentry-sentrypagebreadcrumbs--laravel.png",
+    "label": "Entities/Sentry/SentryPageBreadcrumbs / Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypagebreadcrumbs--spiral",
+    "title": "Entities/Sentry/SentryPageBreadcrumbs",
+    "name": "Spiral",
+    "filename": "entities-sentry-sentrypagebreadcrumbs--spiral.png",
+    "label": "Entities/Sentry/SentryPageBreadcrumbs / Spiral"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-common",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Common",
+    "filename": "entities-sentry-sentrypage--page-common.png",
+    "label": "Entities/Sentry/SentryPage / Page Common"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-event",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Event",
+    "filename": "entities-sentry-sentrypage--page-event.png",
+    "label": "Entities/Sentry/SentryPage / Page Event"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-laravel",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Laravel",
+    "filename": "entities-sentry-sentrypage--page-laravel.png",
+    "label": "Entities/Sentry/SentryPage / Page Laravel"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-spiral",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Spiral",
+    "filename": "entities-sentry-sentrypage--page-spiral.png",
+    "label": "Entities/Sentry/SentryPage / Page Spiral"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-js",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page JS",
+    "filename": "entities-sentry-sentrypage--page-js.png",
+    "label": "Entities/Sentry/SentryPage / Page JS"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-js-message",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page JS Message",
+    "filename": "entities-sentry-sentrypage--page-js-message.png",
+    "label": "Entities/Sentry/SentryPage / Page JS Message"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-python",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Python",
+    "filename": "entities-sentry-sentrypage--page-python.png",
+    "label": "Entities/Sentry/SentryPage / Page Python"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-python-log",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Python Log",
+    "filename": "entities-sentry-sentrypage--page-python-log.png",
+    "label": "Entities/Sentry/SentryPage / Page Python Log"
+  },
+  {
+    "id": "entities-sentry-sentrypage--page-minimal-error-no-trace",
+    "title": "Entities/Sentry/SentryPage",
+    "name": "Page Minimal Error No Trace",
+    "filename": "entities-sentry-sentrypage--page-minimal-error-no-trace.png",
+    "label": "Entities/Sentry/SentryPage / Page Minimal Error No Trace"
+  },
+  {
+    "id": "entities-sentry-tracepreviewcard--default",
+    "title": "Entities/Sentry/TracePreviewCard",
+    "name": "Default",
+    "filename": "entities-sentry-tracepreviewcard--default.png",
+    "label": "Entities/Sentry/TracePreviewCard / Default"
+  },
+  {
+    "id": "entities-sentry-tracepreviewcard--with-errors",
+    "title": "Entities/Sentry/TracePreviewCard",
+    "name": "With Errors",
+    "filename": "entities-sentry-tracepreviewcard--with-errors.png",
+    "label": "Entities/Sentry/TracePreviewCard / With Errors"
+  },
+  {
+    "id": "entities-sentry-tracepreviewcard--long-transaction",
+    "title": "Entities/Sentry/TracePreviewCard",
+    "name": "Long Transaction",
+    "filename": "entities-sentry-tracepreviewcard--long-transaction.png",
+    "label": "Entities/Sentry/TracePreviewCard / Long Transaction"
+  },
+  {
+    "id": "entities-sms-smspage--twilio",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Twilio",
+    "filename": "entities-sms-smspage--twilio.png",
+    "label": "Entities/SMS/SmsPage / Twilio"
+  },
+  {
+    "id": "entities-sms-smspage--vonage",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Vonage",
+    "filename": "entities-sms-smspage--vonage.png",
+    "label": "Entities/SMS/SmsPage / Vonage"
+  },
+  {
+    "id": "entities-sms-smspage--generic",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Generic",
+    "filename": "entities-sms-smspage--generic.png",
+    "label": "Entities/SMS/SmsPage / Generic"
+  },
+  {
+    "id": "entities-sms-smspage--twilio-with-warnings",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Twilio With Warnings",
+    "filename": "entities-sms-smspage--twilio-with-warnings.png",
+    "label": "Entities/SMS/SmsPage / Twilio With Warnings"
+  },
+  {
+    "id": "entities-sms-smspage--vonage-with-warnings",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Vonage With Warnings",
+    "filename": "entities-sms-smspage--vonage-with-warnings.png",
+    "label": "Entities/SMS/SmsPage / Vonage With Warnings"
+  },
+  {
+    "id": "entities-sms-smspage--code-cut-off",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Code Cut Off",
+    "filename": "entities-sms-smspage--code-cut-off.png",
+    "label": "Entities/SMS/SmsPage / Code Cut Off"
+  },
+  {
+    "id": "entities-sms-smspage--several-parts",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Several Parts",
+    "filename": "entities-sms-smspage--several-parts.png",
+    "label": "Entities/SMS/SmsPage / Several Parts"
+  },
+  {
+    "id": "entities-sms-smspage--template-not-filled",
+    "title": "Entities/SMS/SmsPage",
+    "name": "Template Not Filled",
+    "filename": "entities-sms-smspage--template-not-filled.png",
+    "label": "Entities/SMS/SmsPage / Template Not Filled"
+  },
+  {
+    "id": "screens-sentry-sentrytracedetailpage--default",
+    "title": "Screens/Sentry/SentryTraceDetailPage",
+    "name": "Default",
+    "filename": "screens-sentry-sentrytracedetailpage--default.png",
+    "label": "Screens/Sentry/SentryTraceDetailPage / Default"
+  },
+  {
+    "id": "shared-previewcardheader--default",
+    "title": "Shared/PreviewCardHeader",
+    "name": "Default",
+    "filename": "shared-previewcardheader--default.png",
+    "label": "Shared/PreviewCardHeader / Default"
+  }
+]
