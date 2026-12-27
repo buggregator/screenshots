@@ -1,0 +1,79 @@
+[
+  {
+    "id": "entities-smtp-mailcalendar--accepted",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "Accepted",
+    "filename": "entities-smtp-mailcalendar--accepted.png",
+    "label": "Entities/SMTP/MailCalendar / Accepted"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--no-answer",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "No Answer",
+    "filename": "entities-smtp-mailcalendar--no-answer.png",
+    "label": "Entities/SMTP/MailCalendar / No Answer"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--maybe",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "Maybe",
+    "filename": "entities-smtp-mailcalendar--maybe.png",
+    "label": "Entities/SMTP/MailCalendar / Maybe"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--declined",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "Declined",
+    "filename": "entities-smtp-mailcalendar--declined.png",
+    "label": "Entities/SMTP/MailCalendar / Declined"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--cancelled",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "Cancelled",
+    "filename": "entities-smtp-mailcalendar--cancelled.png",
+    "label": "Entities/SMTP/MailCalendar / Cancelled"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--three-days",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "Three Days",
+    "filename": "entities-smtp-mailcalendar--three-days.png",
+    "label": "Entities/SMTP/MailCalendar / Three Days"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--late-on-saturday",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "Late On Saturday",
+    "filename": "entities-smtp-mailcalendar--late-on-saturday.png",
+    "label": "Entities/SMTP/MailCalendar / Late On Saturday"
+  },
+  {
+    "id": "entities-smtp-mailcalendar--no-date",
+    "title": "Entities/SMTP/MailCalendar",
+    "name": "No Date",
+    "filename": "entities-smtp-mailcalendar--no-date.png",
+    "label": "Entities/SMTP/MailCalendar / No Date"
+  },
+  {
+    "id": "entities-smtp-mailwatch--default",
+    "title": "Entities/SMTP/MailWatch",
+    "name": "Default",
+    "filename": "entities-smtp-mailwatch--default.png",
+    "label": "Entities/SMTP/MailWatch / Default"
+  },
+  {
+    "id": "entities-smtp-mailwatch--short",
+    "title": "Entities/SMTP/MailWatch",
+    "name": "Short",
+    "filename": "entities-smtp-mailwatch--short.png",
+    "label": "Entities/SMTP/MailWatch / Short"
+  },
+  {
+    "id": "entities-smtp-mailwatch--light-mail",
+    "title": "Entities/SMTP/MailWatch",
+    "name": "Light Mail",
+    "filename": "entities-smtp-mailwatch--light-mail.png",
+    "label": "Entities/SMTP/MailWatch / Light Mail"
+  }
+]
