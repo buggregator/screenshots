@@ -1,0 +1,16 @@
+[
+  {
+    "id": "entities-plugin-page--default",
+    "title": "Entities/Plugin/Page",
+    "name": "Default",
+    "filename": "entities-plugin-page--default.png",
+    "label": "Entities/Plugin/Page / Default"
+  },
+  {
+    "id": "entities-plugin-page--long-empty-and-unknown",
+    "title": "Entities/Plugin/Page",
+    "name": "Long Empty And Unknown",
+    "filename": "entities-plugin-page--long-empty-and-unknown.png",
+    "label": "Entities/Plugin/Page / Long Empty And Unknown"
+  }
+]
