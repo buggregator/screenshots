@@ -1,0 +1,16 @@
+[
+  {
+    "id": "entities-plugin-readyplugins--default",
+    "title": "Entities/Plugin/ReadyPlugins",
+    "name": "Default",
+    "filename": "entities-plugin-readyplugins--default.png",
+    "label": "Entities/Plugin/ReadyPlugins / Default"
+  },
+  {
+    "id": "entities-plugin-readyplugins--turning-on",
+    "title": "Entities/Plugin/ReadyPlugins",
+    "name": "Turning On",
+    "filename": "entities-plugin-readyplugins--turning-on.png",
+    "label": "Entities/Plugin/ReadyPlugins / Turning On"
+  }
+]
