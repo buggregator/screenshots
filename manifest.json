@@ -1,0 +1,30 @@
+[
+  {
+    "id": "entities-mockserver-mockserviceshelf--default",
+    "title": "Entities/MockServer/MockServiceShelf",
+    "name": "Default",
+    "filename": "entities-mockserver-mockserviceshelf--default.png",
+    "label": "Entities/MockServer/MockServiceShelf / Default"
+  },
+  {
+    "id": "entities-mockserver-mockserviceshelf--loading",
+    "title": "Entities/MockServer/MockServiceShelf",
+    "name": "Loading",
+    "filename": "entities-mockserver-mockserviceshelf--loading.png",
+    "label": "Entities/MockServer/MockServiceShelf / Loading"
+  },
+  {
+    "id": "entities-mockserver-mockserviceshelf--offline",
+    "title": "Entities/MockServer/MockServiceShelf",
+    "name": "Offline",
+    "filename": "entities-mockserver-mockserviceshelf--offline.png",
+    "label": "Entities/MockServer/MockServiceShelf / Offline"
+  },
+  {
+    "id": "entities-mockserver-mockserviceshelf--silent",
+    "title": "Entities/MockServer/MockServiceShelf",
+    "name": "Silent",
+    "filename": "entities-mockserver-mockserviceshelf--silent.png",
+    "label": "Entities/MockServer/MockServiceShelf / Silent"
+  }
+]
