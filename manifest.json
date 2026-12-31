@@ -1,0 +1,107 @@
+[
+  {
+    "id": "entities-mcp-calldetail--default",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Default",
+    "filename": "entities-mcp-calldetail--default.png",
+    "label": "Entities/Mcp/CallDetail / Default"
+  },
+  {
+    "id": "entities-mcp-calldetail--tool-error",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Tool Error",
+    "filename": "entities-mcp-calldetail--tool-error.png",
+    "label": "Entities/Mcp/CallDetail / Tool Error"
+  },
+  {
+    "id": "entities-mcp-calldetail--protocol-error",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Protocol Error",
+    "filename": "entities-mcp-calldetail--protocol-error.png",
+    "label": "Entities/Mcp/CallDetail / Protocol Error"
+  },
+  {
+    "id": "entities-mcp-calldetail--running",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Running",
+    "filename": "entities-mcp-calldetail--running.png",
+    "label": "Entities/Mcp/CallDetail / Running"
+  },
+  {
+    "id": "entities-mcp-calldetail--asked-a-person",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Asked A Person",
+    "filename": "entities-mcp-calldetail--asked-a-person.png",
+    "label": "Entities/Mcp/CallDetail / Asked A Person"
+  },
+  {
+    "id": "entities-mcp-calldetail--cancelled",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Cancelled",
+    "filename": "entities-mcp-calldetail--cancelled.png",
+    "label": "Entities/Mcp/CallDetail / Cancelled"
+  },
+  {
+    "id": "entities-mcp-calldetail--long-answer",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Long Answer",
+    "filename": "entities-mcp-calldetail--long-answer.png",
+    "label": "Entities/Mcp/CallDetail / Long Answer"
+  },
+  {
+    "id": "entities-mcp-calldetail--contents-not-kept",
+    "title": "Entities/Mcp/CallDetail",
+    "name": "Contents Not Kept",
+    "filename": "entities-mcp-calldetail--contents-not-kept.png",
+    "label": "Entities/Mcp/CallDetail / Contents Not Kept"
+  },
+  {
+    "id": "entities-mcp-runcalls--default",
+    "title": "Entities/Mcp/RunCalls",
+    "name": "Default",
+    "filename": "entities-mcp-runcalls--default.png",
+    "label": "Entities/Mcp/RunCalls / Default"
+  },
+  {
+    "id": "entities-mcp-runcalls--by-trace",
+    "title": "Entities/Mcp/RunCalls",
+    "name": "By Trace",
+    "filename": "entities-mcp-runcalls--by-trace.png",
+    "label": "Entities/Mcp/RunCalls / By Trace"
+  },
+  {
+    "id": "entities-mcp-runcalls--more-calls",
+    "title": "Entities/Mcp/RunCalls",
+    "name": "More Calls",
+    "filename": "entities-mcp-runcalls--more-calls.png",
+    "label": "Entities/Mcp/RunCalls / More Calls"
+  },
+  {
+    "id": "screens-mcpservers-mcpcallspage--default",
+    "title": "Screens/McpServers/McpCallsPage",
+    "name": "Default",
+    "filename": "screens-mcpservers-mcpcallspage--default.png",
+    "label": "Screens/McpServers/McpCallsPage / Default"
+  },
+  {
+    "id": "screens-mcpservers-mcpcallspage--empty",
+    "title": "Screens/McpServers/McpCallsPage",
+    "name": "Empty",
+    "filename": "screens-mcpservers-mcpcallspage--empty.png",
+    "label": "Screens/McpServers/McpCallsPage / Empty"
+  },
+  {
+    "id": "screens-mcpservers-mcpcallspage--failed",
+    "title": "Screens/McpServers/McpCallsPage",
+    "name": "Failed",
+    "filename": "screens-mcpservers-mcpcallspage--failed.png",
+    "label": "Screens/McpServers/McpCallsPage / Failed"
+  },
+  {
+    "id": "screens-mcpservers-mcpconnectpage--default",
+    "title": "Screens/McpServers/McpConnectPage",
+    "name": "Default",
+    "filename": "screens-mcpservers-mcpconnectpage--default.png",
+    "label": "Screens/McpServers/McpConnectPage / Default"
+  }
+]
